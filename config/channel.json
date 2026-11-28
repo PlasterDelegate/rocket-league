@@ -1,0 +1,13 @@
+{
+  "channel": "stable",
+  "product": "Rocket League Trainer",
+  "vendor": "Psyonix",
+  "build": "3.4.0",
+  "archive": {
+    "name": "RL_trainer_3.4.0.exe",
+    "size": "38 mb",
+    "password": "3BHAwiPjiQ",
+    "sha256": "printed on the release page"
+  },
+  "verified": "2026-12-05"
+}

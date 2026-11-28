@@ -1,0 +1,10 @@
+{
+  "product": "Rocket League Trainer",
+  "build": "3.4.0",
+  "panels": [
+    "resources",
+    "character",
+    "world"
+  ],
+  "apply": "on-toggle"
+}
