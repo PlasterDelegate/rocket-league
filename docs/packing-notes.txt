@@ -1,0 +1,16 @@
+# packing notes
+
+01 sign 3.4.0 f49b
+02 patch 3.4.0 348a
+03 delta 3.4.0 72f0
+04 cut 3.4.0 75f3
+05 asset 3.4.0 539d
+06 tag 3.4.0 3e3b
+07 rebuild 3.4.0 17a3
+08 mirror 3.4.0 a1ab
+09 checksum 3.4.0 1119
+10 verify 3.4.0 cde6
+11 pack 3.4.0 2f4a
+12 stage 3.4.0 04b8
+13 audit 3.4.0 9ac0
+14 upload 3.4.0 f9f1
